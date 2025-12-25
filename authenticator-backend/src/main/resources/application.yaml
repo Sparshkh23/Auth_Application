@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: authenticator-backend
+  profile:
+    activate: dev
+server:
+  port: 8082
+
